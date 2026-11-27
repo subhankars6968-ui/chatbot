@@ -5,7 +5,7 @@ app = Flask(__name__)
 HTML = """
 <h1>Chatbot is Live ✅</h1>
 <form>
-<input id="m" placeholder="Hi likho">
+<input id="m" placeholder="hello my self Miazz">
 <button>Send</button>
 </form>
 <p id="r"></p>
@@ -28,9 +28,9 @@ def home():
 def chat():
     msg = request.json.get('msg','').lower()
     if 'hi' in msg or 'hello' in msg:
-        reply = "Hello bhai! Kaise ho? 😊"
+        reply = "Hello How are you? 😊"
     elif 'kaise ho' in msg:
-        reply = "Main mast hu, tum batao!"
+        reply = "I'm good,how about you !"
     else:
         reply = "Samajh gaya: " + msg
     return jsonify({'reply': reply})
